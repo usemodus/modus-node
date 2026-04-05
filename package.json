@@ -1,0 +1,18 @@
+{
+  "name": "@usemodus/node",
+  "version": "0.0.1",
+  "description": "Node SDK placeholder for Modus.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "echo 'No build step'"
+  },
+  "dependencies": {
+    "@usemodus/core": "^0.0.1"
+  }
+}
